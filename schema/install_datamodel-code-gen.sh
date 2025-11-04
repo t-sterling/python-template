@@ -1,0 +1,1 @@
+pip install --only-binary=:all: datamodel-code-generator

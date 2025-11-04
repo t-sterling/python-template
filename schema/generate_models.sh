@@ -1,0 +1,1 @@
+datamodel-codegen --input platform.json --output models.py

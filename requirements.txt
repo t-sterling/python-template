@@ -1,0 +1,11 @@
+# === Core web framework and utilities ===
+fastapi==0.115.2                    # Async web framework for building APIs
+uvicorn[standard]==0.30.6           # ASGI web server to run FastAPI
+pydantic==2.9.2                     # Data validation / settings management
+pydantic-core==2.23.4               # Internal engine used by pydantic>=2
+python-dotenv==1.0.1                # Load environment variables from .env files
+
+# === Developer experience / code quality ===
+flake8==7.1.1               # Linter – finds syntax & style issues
+black==24.10.0              # Auto-formatter for consistent code style
+isort==5.13.2               # Automatically sorts imports
